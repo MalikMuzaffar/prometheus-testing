@@ -1,0 +1,11 @@
+{
+  "name": "prometheus-api",
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "body-parser": "^2.2.1",
+    "express": "^5.2.1",
+    "mongoose": "^9.0.1",
+    "prom-client": "^15.1.3"
+  }
+}
